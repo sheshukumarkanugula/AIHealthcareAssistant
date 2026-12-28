@@ -1,0 +1,6 @@
+@AIHealthcareAssistant_HostAddress = http://localhost:5036
+
+GET {{AIHealthcareAssistant_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
